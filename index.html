@@ -3,214 +3,157 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#102c55">
-<meta name="description" content="AccountRestore helps people understand Facebook and Instagram account restrictions, disabled accounts and official recovery procedures.">
-<title>AccountRestore | Social Account Recovery Assistance</title>
+<meta name="description" content="Independent Facebook and Instagram account recovery guidance.">
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<title>AccountRestore | Account Recovery Assistance</title>
+
 <style>
-:root {
-  --navy:#102c55;
-  --blue:#1769e0;
-  --light:#f3f7fd;
-  --text:#1b2940;
-  --muted:#64748b;
-  --white:#ffffff;
-}
-* {box-sizing:border-box;margin:0;padding:0}
-body {
-  font-family:Arial,sans-serif;
-  background:var(--light);
-  color:var(--text);
-  line-height:1.6;
-}
-header {
-  background:var(--navy);
-  color:white;
-  padding:17px 6%;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:12px;
-}
-.logo {font-size:23px;font-weight:800}
-.logo span {color:#72b5ff}
-nav a {
-  color:white;
-  text-decoration:none;
-  margin-left:15px;
-  font-size:14px;
-}
-.hero {
-  background:linear-gradient(135deg,#102c55,#1769e0);
-  color:white;
-  padding:75px 7%;
-  text-align:center;
-}
-.hero h1 {
-  font-size:clamp(30px,6vw,48px);
-  line-height:1.2;
-  margin-bottom:18px;
-}
-.hero p {
-  max-width:650px;
-  margin:0 auto 25px;
-  color:#e5efff;
-}
-.btn {
-  display:inline-block;
-  background:white;
-  color:var(--navy);
-  padding:13px 23px;
-  border-radius:8px;
-  text-decoration:none;
-  font-weight:bold;
-}
-section {padding:48px 7%}
-.section-title {text-align:center;margin-bottom:28px}
-.section-title h2 {font-size:28px;color:var(--navy)}
-.section-title p {color:var(--muted)}
-.grid {
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-  gap:18px;
-}
-.card {
-  background:white;
-  padding:24px;
-  border-radius:13px;
-  box-shadow:0 4px 18px rgba(20,40,80,.06);
-}
-.card h3 {color:var(--navy);margin-bottom:9px}
-.card p {color:var(--muted);font-size:14px}
-.card a {
-  display:inline-block;
-  margin-top:15px;
-  color:var(--blue);
-  font-weight:bold;
-  text-decoration:none;
-}
-.notice {
-  background:#e6f0ff;
-  border-left:4px solid var(--blue);
-  padding:18px;
-  border-radius:8px;
-}
-footer {
-  background:var(--navy);
-  color:white;
-  padding:30px 7%;
-  text-align:center;
-  font-size:13px;
-}
-footer a {color:#a9d2ff}
-@media(max-width:600px) {
-  header {flex-direction:column}
-  nav a {margin:0 6px}
-  .hero {padding:55px 6%}
-}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#f3f7fd;color:#1b2940;line-height:1.6}
+header{background:#102c55;color:white;padding:18px 6%;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.logo{font-size:23px;font-weight:800}
+.logo span{color:#72b5ff}
+nav a{color:white;text-decoration:none;margin-left:14px;font-size:14px}
+.hero{background:linear-gradient(135deg,#102c55,#1769e0);color:white;text-align:center;padding:65px 7%}
+.hero h1{font-size:clamp(30px,6vw,46px);line-height:1.2;margin-bottom:16px}
+.hero p{max-width:650px;margin:0 auto 24px;color:#e5efff}
+.btn{display:inline-block;background:white;color:#102c55;padding:13px 22px;border-radius:8px;text-decoration:none;font-weight:bold;border:0;cursor:pointer}
+.install{background:#e5efff;color:#102c55;margin-top:12px;display:none}
+section{padding:45px 7%}
+.heading{text-align:center;margin-bottom:25px}
+.heading h2{color:#102c55;font-size:28px}
+.heading p{color:#64748b}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:white;padding:23px;border-radius:12px;box-shadow:0 4px 16px rgba(20,40,80,.06)}
+.card h3{color:#102c55;margin-bottom:9px}
+.card p{color:#64748b;font-size:14px}
+.card a{display:inline-block;margin-top:13px;color:#1769e0;font-weight:bold;text-decoration:none}
+.notice{background:#e5efff;border-left:4px solid #1769e0;padding:18px;border-radius:8px}
+footer{background:#102c55;color:white;padding:30px 7%;text-align:center;font-size:13px}
+footer p{margin:5px}
+footer a{color:#a9d2ff}
+@media(max-width:600px){header{flex-direction:column}nav a{margin:0 6px}}
 </style>
 </head>
-<body>
 
+<body>
 <header>
-  <div class="logo">Account<span>Restore</span></div>
-  <nav>
-    <a href="#services">Services</a>
-    <a href="#recovery">Recovery</a>
-    <a href="#about">About</a>
-  </nav>
+<div class="logo">Account<span>Restore</span></div>
+<nav>
+<a href="#services">Services</a>
+<a href="#recovery">Recovery</a>
+<a href="#about">About</a>
+</nav>
 </header>
 
 <div class="hero">
-  <h1>Your Social Account. Your Digital Identity.</h1>
-  <p>
-    Understand account restrictions, disabled profiles,
-    login problems and official recovery procedures.
-    Get clear guidance for Facebook and Instagram.
-  </p>
-  <a href="#services" class="btn">Get Recovery Assistance</a>
+<h1>Your Social Account. Your Digital Identity.</h1>
+<p>Understand disabled accounts, restrictions, hacked profiles and official Facebook and Instagram recovery procedures.</p>
+<a href="#services" class="btn">Get Started</a>
+<br>
+<button id="installBtn" class="btn install">Install AccountRestore</button>
 </div>
 
 <section id="services">
-  <div class="section-title">
-    <h2>How Can We Help You?</h2>
-    <p>Choose the problem affecting your social media account.</p>
-  </div>
-
-  <div class="grid">
-    <div class="card">
-      <h3>Facebook Disabled</h3>
-      <p>Understand why an account may be disabled and learn about available official appeal options.</p>
-      <a href="#recovery">Explore guidance →</a>
-    </div>
-    <div class="card">
-      <h3>Instagram Disabled</h3>
-      <p>Learn how to check account status and follow Instagram's official review procedures.</p>
-      <a href="#recovery">Explore guidance →</a>
-    </div>
-    <div class="card">
-      <h3>Hacked Accounts</h3>
-      <p>Find guidance on securing your email, changing compromised passwords and recovering access.</p>
-      <a href="#recovery">Get assistance →</a>
-    </div>
-    <div class="card">
-      <h3>Account Restrictions</h3>
-      <p>Understand restrictions, account warnings and available review options.</p>
-      <a href="#recovery">Learn more →</a>
-    </div>
-  </div>
+<div class="heading">
+<h2>How Can We Help?</h2>
+<p>Choose the problem affecting your account.</p>
+</div>
+<div class="grid">
+<div class="card">
+<h3>Facebook Disabled</h3>
+<p>Understand disabled accounts and available official review options.</p>
+<a href="https://www.facebook.com/help/" target="_blank" rel="noopener">Explore guidance →</a>
+</div>
+<div class="card">
+<h3>Instagram Disabled</h3>
+<p>Learn about account status and official review procedures.</p>
+<a href="https://help.instagram.com/" target="_blank" rel="noopener">Explore guidance →</a>
+</div>
+<div class="card">
+<h3>Hacked Accounts</h3>
+<p>Learn how to secure your email and recover compromised accounts.</p>
+<a href="#recovery">Get guidance →</a>
+</div>
+<div class="card">
+<h3>Account Restrictions</h3>
+<p>Understand warnings, restrictions and review options.</p>
+<a href="#recovery">Learn more →</a>
+</div>
+</div>
 </section>
 
 <section id="recovery">
-  <div class="section-title">
-    <h2>Official Recovery Resources</h2>
-    <p>Start your recovery through Meta's official channels.</p>
-  </div>
-  <div class="grid">
-    <div class="card">
-      <h3>Facebook Recovery</h3>
-      <p>Official Facebook hacked account recovery service.</p>
-      <a href="https://www.facebook.com/hacked" target="_blank" rel="noopener">Open Facebook Recovery →</a>
-    </div>
-    <div class="card">
-      <h3>Instagram Recovery</h3>
-      <p>Official Instagram help and account recovery resources.</p>
-      <a href="https://www.instagram.com/hacked/" target="_blank" rel="noopener">Open Instagram Recovery →</a>
-    </div>
-    <div class="card">
-      <h3>Meta Help Centre</h3>
-      <p>Find official help for account access and restrictions.</p>
-      <a href="https://www.facebook.com/help/" target="_blank" rel="noopener">Visit Help Centre →</a>
-    </div>
-  </div>
+<div class="heading">
+<h2>Official Recovery Resources</h2>
+<p>Use official Meta recovery services.</p>
+</div>
+<div class="grid">
+<div class="card">
+<h3>Facebook Recovery</h3>
+<p>Official hacked account recovery.</p>
+<a href="https://www.facebook.com/hacked" target="_blank" rel="noopener">Open Facebook →</a>
+</div>
+<div class="card">
+<h3>Instagram Recovery</h3>
+<p>Official Instagram compromised account support.</p>
+<a href="https://www.instagram.com/hacked/" target="_blank" rel="noopener">Open Instagram →</a>
+</div>
+<div class="card">
+<h3>Meta Help Centre</h3>
+<p>Find account access and security information.</p>
+<a href="https://www.facebook.com/help/" target="_blank" rel="noopener">Visit Help Centre →</a>
+</div>
+</div>
 </section>
 
 <section id="about">
-  <div class="section-title">
-    <h2>Why AccountRestore?</h2>
-  </div>
-  <div class="notice">
-    AccountRestore is an independent account recovery guidance
-    platform. We help users understand their account problems,
-    prepare appeal information and navigate official recovery
-    channels.
-
-    <br><br>
-    We are not affiliated with, endorsed by, or operated by Meta,
-    Facebook or Instagram. We cannot directly remove restrictions
-    or guarantee account restoration.
-
-    <br><br>
-    Never share your password, login codes or recovery codes with us.
-  </div>
+<div class="heading"><h2>About AccountRestore</h2></div>
+<div class="notice">
+AccountRestore is an independent platform offering account recovery education, guidance and appeal preparation.
+<br><br>
+We are not affiliated with or endorsed by Meta, Facebook or Instagram. We cannot directly remove account restrictions or guarantee restoration.
+<br><br>
+Never share your passwords, login codes or recovery codes with us.
+</div>
 </section>
 
 <footer>
-  <div class="logo">Account<span>Restore</span></div>
-  <p>Helping people navigate social media account recovery.</p>
-  <p>Independent service. Not affiliated with Meta.</p>
-  <p>© 2026 AccountRestore. All rights reserved.</p>
+<div class="logo">Account<span>Restore</span></div>
+<p>Helping people navigate social media account recovery.</p>
+<p>Independent service. Not affiliated with Meta.</p>
+<p>© 2026 AccountRestore. All rights reserved.</p>
 </footer>
 
+<script>
+let installPrompt;
+
+const installBtn = document.getElementById("installBtn");
+
+window.addEventListener("beforeinstallprompt", event => {
+  event.preventDefault();
+  installPrompt = event;
+  installBtn.style.display = "inline-block";
+});
+
+installBtn.addEventListener("click", async () => {
+  if (!installPrompt) return;
+
+  installPrompt.prompt();
+  await installPrompt.userChoice;
+  installPrompt = null;
+  installBtn.style.display = "none";
+});
+
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js")
+      .catch(error => console.error("Service worker error:", error));
+  });
+}
+</script>
 </body>
 </html>
