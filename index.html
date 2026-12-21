@@ -102,6 +102,7 @@ nav a:hover {
   text-decoration: none;
   font-weight: bold;
   transition: 0.2s;
+  text-align: center;
 }
 
 .btn-primary {
@@ -219,6 +220,55 @@ nav a:hover {
   margin-bottom: 12px;
 }
 
+/* Paid assistance section */
+.pricing-section {
+  background: #eaf2fc;
+}
+
+.pricing-card {
+  border-top: 5px solid #2677c9;
+  display: flex;
+  flex-direction: column;
+}
+
+.pricing-card .price {
+  font-size: 30px;
+  font-weight: bold;
+  color: #102c55;
+  margin: 12px 0;
+}
+
+.pricing-card ul {
+  padding-left: 20px;
+  color: #63738a;
+  font-size: 14px;
+  margin: 12px 0 18px;
+}
+
+.pricing-card li {
+  margin-bottom: 7px;
+}
+
+.pricing-card .payment-btn {
+  display: block;
+  background: #1264ad;
+  color: white;
+  padding: 13px 16px;
+  border-radius: 8px;
+  text-align: center;
+  margin-top: auto;
+}
+
+.pricing-note {
+  background: white;
+  border-left: 4px solid #e5a62b;
+  border-radius: 7px;
+  padding: 16px;
+  margin-top: 22px;
+  color: #59451e;
+  font-size: 13px;
+}
+
 .about {
   background: white;
 }
@@ -316,6 +366,7 @@ footer p {
       <a href="#home">Home</a>
       <a href="#platforms">Platforms</a>
       <a href="#tools">Free Tools</a>
+      <a href="#pricing">Services</a>
       <a href="#about">About</a>
       <a href="https://docs.google.com/forms/d/e/1FAIpQLSewGuz1ndA5TZcJlKBP4ErvNTA9bqTshpd1W0psEBGyDodAzw/viewform">Request Help</a>
     </div>
@@ -362,7 +413,6 @@ footer p {
   <div class="platform-grid">
 
     <div class="card platform-card">
-
       <svg class="platform-icon" viewBox="0 0 100 100"
         role="img" aria-label="Facebook icon">
         <rect width="100" height="100" rx="22" fill="#1877F2"/>
@@ -377,11 +427,9 @@ footer p {
       </p>
 
       <a href="diagnosis.html">Get Facebook Guidance →</a>
-
     </div>
 
     <div class="card platform-card">
-
       <svg class="platform-icon" viewBox="0 0 100 100"
         role="img" aria-label="Instagram icon">
         <defs>
@@ -413,7 +461,6 @@ footer p {
       </p>
 
       <a href="diagnosis.html">Get Instagram Guidance →</a>
-
     </div>
 
   </div>
@@ -487,6 +534,83 @@ footer p {
   </div>
 </section>
 
+<!-- PAID ASSISTANCE SERVICES -->
+<section class="pricing-section" id="pricing">
+  <div class="container">
+
+    <h2 class="section-title">Our Paid Assistance Services</h2>
+
+    <p class="section-intro">
+      Need additional support? Choose the assistance service that best
+      matches your situation.
+    </p>
+
+    <div class="service-grid">
+
+      <div class="card pricing-card">
+        <h3>Personal Recovery Guidance</h3>
+
+        <div class="price">KSh 650</div>
+
+        <p>
+          Personal guidance to help you understand your account access
+          problem and identify appropriate next steps.
+        </p>
+
+        <ul>
+          <li>Review of your described account problem</li>
+          <li>Guidance on relevant official recovery options</li>
+          <li>Practical next-step recommendations</li>
+          <li>Guidance on account safety</li>
+        </ul>
+
+        <a class="payment-btn"
+           href="https://paystack.shop/pay/37y9mdx2p1"
+           target="_blank"
+           rel="noopener noreferrer">
+          Pay KSh 650
+        </a>
+      </div>
+
+      <div class="card pricing-card">
+        <h3>Appeal Preparation Assistance</h3>
+
+        <div class="price">KSh 1,300</div>
+
+        <p>
+          Assistance preparing a clear, respectful and truthful
+          Facebook or Instagram account appeal.
+        </p>
+
+        <ul>
+          <li>Review of your explanation of the problem</li>
+          <li>Help structuring your appeal message</li>
+          <li>Clear and professional appeal wording</li>
+          <li>Guidance on submitting through official channels</li>
+        </ul>
+
+        <a class="payment-btn"
+           href="https://paystack.shop/pay/ywdoitaod5"
+           target="_blank"
+           rel="noopener noreferrer">
+          Pay KSh 1,300
+        </a>
+      </div>
+
+    </div>
+
+    <div class="pricing-note">
+      <strong>Please note:</strong>
+      These payments cover guidance and appeal preparation only.
+      AccountRestore is independent and cannot access Meta systems,
+      directly restore accounts or guarantee a successful appeal.
+      Your payment does not guarantee account recovery.
+      You should never provide passwords, login codes or recovery codes.
+    </div>
+
+  </div>
+</section>
+
 <section class="steps">
   <div class="container">
     <h2 class="section-title">How It Works</h2>
@@ -537,7 +661,6 @@ footer p {
      href="https://docs.google.com/forms/d/e/1FAIpQLSewGuz1ndA5TZcJlKBP4ErvNTA9bqTshpd1W0psEBGyDodAzw/viewform">
     Submit Your Request
   </a>
-
 </section>
 
 <section class="container about" id="about">
@@ -567,6 +690,7 @@ footer p {
   <div class="footer-links">
     <a href="diagnosis.html">Account Diagnosis</a>
     <a href="appeal.html">Appeal Assistant</a>
+    <a href="#pricing">Paid Services</a>
     <a href="https://docs.google.com/forms/d/e/1FAIpQLSewGuz1ndA5TZcJlKBP4ErvNTA9bqTshpd1W0psEBGyDodAzw/viewform">Request Assistance</a>
     <a href="contact.html">Contact & Support</a>
     <a href="privacy.html">Privacy Policy</a>
