@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102c55">
+<title>Account Diagnosis | AccountRestore</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f3f7fd;color:#172b49}
+header{background:#102c55;color:white;padding:20px;text-align:center}
+main{max-width:650px;margin:35px auto;padding:20px}
+.card{background:white;padding:25px;border-radius:14px;box-shadow:0 4px 18px #102c5512}
+h1,h2{color:#102c55}
+p{line-height:1.6;color:#596b82}
+label{display:block;margin:18px 0 7px;font-weight:bold}
+select{width:100%;padding:14px;border:1px solid #ccd6e5;border-radius:8px;font-size:16px;background:white}
+button{width:100%;padding:14px;margin-top:20px;background:#1769e0;color:white;border:0;border-radius:8px;font-size:16px;font-weight:bold}
+.result{margin-top:25px;padding:18px;background:#eaf2ff;border-radius:10px;display:none}
+a{color:#1769e0;font-weight:bold}
+.small{font-size:13px;color:#64748b}
+</style>
+</head>
+<body>
+<header>
+<h2 style="color:white;margin:0">AccountRestore</h2>
+<p style="color:#dceaff;margin:5px">Account Problem Diagnosis</p>
+</header>
+
+<main>
+<div class="card">
+<h1>Let's understand your account problem</h1>
+<p>Answer these questions to receive guidance for your Facebook or Instagram account.</p>
+
+<label for="platform">1. Which platform are you having problems with?</label>
+<select id="platform">
+<option value="">Select platform</option>
+<option value="Facebook">Facebook</option>
+<option value="Instagram">Instagram</option>
+</select>
+
+<label for="problem">2. What is happening to your account?</label>
+<select id="problem">
+<option value="">Select your problem</option>
+<option value="disabled">My account has been disabled</option>
+<option value="suspended">My account has been suspended</option>
+<option value="hacked">My account has been hacked</option>
+<option value="restricted">My account has restrictions</option>
+<option value="login">I cannot log in</option>
+<option value="verification">I have an identity verification problem</option>
+</select>
+
+<label for="message">3. What message does the platform display? (Optional)</label>
+<select id="message">
+<option value="">Select if applicable</option>
+<option value="review">Request a review</option>
+<option value="permanently">Permanently disabled</option>
+<option value="suspicious">Suspicious activity detected</option>
+<option value="identity">Confirm your identity</option>
+<option value="unknown">I don't understand the message</option>
+</select>
+
+<button onclick="diagnose()">Diagnose My Problem</button>
+
+<div id="result" class="result" aria-live="polite"></div>
+</div>
+
+<p class="small" style="margin-top:20px">
+Privacy: Your answers are processed on your device and are not submitted to a server. Never enter passwords, login codes or identity documents here.
+</p>
+<p style="text-align:center"><a href="./index.html">← Back to AccountRestore homepage</a></p>
+</main>
+
+<script>
+function diagnose(){
+const platform=document.getElementById("platform").value;
+const problem=document.getElementById("problem").value;
+const message=document.getElementById("message").value;
+const result=document.getElementById("result");
+
+if(!platform||!problem){
+alert("Please select your platform and account problem.");
+return;
+}
+
+let title="";
+let advice="";
+let link="";
+
+if(problem==="disabled"||problem==="suspended"){
+title="Disabled or suspended account";
+advice="Review the notice displayed when you attempt to log in. Follow the official review or appeal instructions provided by the platform. If a review is available, submit accurate information and wait for the response.";
+link=platform==="Facebook"?"https://www.facebook.com/help/":"https://help.instagram.com/";
+}
+else if(problem==="hacked"){
+title="Possible account compromise";
+advice="Use the official compromised-account recovery service. Secure your email account, change reused passwords and review any unfamiliar devices or sessions.";
+link=platform==="Facebook"?"https://www.facebook.com/hacked":"https://www.instagram.com/hacked/";
+}
+else if(problem==="restricted"){
+title="Account restrictions";
+advice="Check your account status and any notices about policy violations. Review the affected content and use the official review option if one is available.";
+link=platform==="Facebook"?"https://www.facebook.com/account_status":"https://www.instagram.com/account_status/";
+}
+else if(problem==="login"){
+title="Login difficulties";
+advice="Check your username, email or phone number. Try the official account recovery process and make sure you still have access to your registered email or phone.";
+link=platform==="Facebook"?"https://www.facebook.com/login/identify":"https://www.instagram.com/accounts/password/reset/";
+}
+else{
+title="Identity verification";
+advice="Follow the identity verification instructions displayed by the platform. Only submit documents through an official Meta website or app.";
+link=platform==="Facebook"?"https://www.facebook.com/help/":"https://help.instagram.com/";
+}
+
+let extra="";
+if(message==="permanently"){
+extra=" The notice may indicate a permanent decision. Check whether the platform offers any further review option.";
+}
+if(message==="review"){
+extra=" Follow the review instructions and keep a record of your submission.";
+}
+if(message==="suspicious"){
+extra=" Prioritise securing your email and checking for unauthorised access.";
+}
+if(message==="identity"){
+extra=" Follow the official identity confirmation instructions.";
+}
+
+result.style.display="block";
+result.innerHTML="<h2>"+title+"</h2><p>"+advice+extra+"</p><p><strong>Recommended next step:</strong></p><p><a href='"+link+"' target='_blank' rel='noopener'>Open official "+platform+" support →</a></p><p class='small'>This is guidance, not a direct account-status check or a guarantee of restoration.</p>";
+result.scrollIntoView({behavior:"smooth"});
+}
+</script>
+</body>
+</html>
