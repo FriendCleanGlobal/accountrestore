@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102c55">
+<title>Appeal Assistant | AccountRestore</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f3f7fd;color:#1b2940;font-family:Arial,sans-serif;line-height:1.6}
+header{background:#102c55;color:white;padding:20px;text-align:center}
+main{max-width:700px;margin:30px auto;padding:18px}
+.card{background:white;padding:25px;border-radius:14px;box-shadow:0 4px 20px #102c5510}
+h1,h2{color:#102c55}
+label{display:block;margin:17px 0 7px;font-weight:bold}
+input,select,textarea{width:100%;padding:13px;border:1px solid #cbd5e1;border-radius:8px;font-size:16px;font-family:Arial}
+textarea{min-height:100px;resize:vertical}
+button{padding:14px;border:0;border-radius:8px;background:#1769e0;color:white;font-weight:bold;font-size:15px;cursor:pointer;margin-top:18px;width:100%}
+.secondary{background:#102c55}
+.result{display:none;margin-top:25px}
+#letter{white-space:pre-wrap;background:#f5f8ff;border:1px solid #dce6f5;padding:18px;border-radius:8px;font-size:14px}
+.notice{background:#eaf2ff;padding:14px;border-radius:8px;font-size:13px;margin-top:15px}
+a{color:#1769e0}
+</style>
+</head>
+<body>
+<header>
+<h2 style="color:white;margin:0">AccountRestore</h2>
+<p style="margin:5px;color:#dceaff">Personalised Appeal Assistant</p>
+</header>
+
+<main>
+<div class="card">
+<h1>Prepare Your Appeal Letter</h1>
+<p>Provide accurate information to create a professional appeal draft.</p>
+
+<label for="platform">Social media platform</label>
+<select id="platform">
+<option value="Facebook">Facebook</option>
+<option value="Instagram">Instagram</option>
+</select>
+
+<label for="problem">What happened?</label>
+<select id="problem">
+<option value="disabled">My account was disabled</option>
+<option value="suspended">My account was suspended</option>
+<option value="restricted">My account has restrictions</option>
+<option value="review">My account is under review</option>
+</select>
+
+<label for="username">Account username or profile name (optional)</label>
+<input id="username" maxlength="100" placeholder="Enter your profile name">
+
+<label for="date">When did the problem start?</label>
+<input id="date" type="date">
+
+<label for="explanation">Explain what happened</label>
+<textarea id="explanation" maxlength="1200" placeholder="Describe the problem truthfully. Do not include passwords, login codes or identity documents."></textarea>
+
+<label for="action">What would you like Meta to do?</label>
+<select id="action">
+<option value="review">Review my account</option>
+<option value="explanation">Explain the reason for the restriction</option>
+<option value="access">Help me understand available access restoration options</option>
+</select>
+
+<button onclick="generate()">Generate Appeal Letter</button>
+
+<div class="result" id="result">
+<h2>Your Appeal Draft</h2>
+<div id="letter"></div>
+<button class="secondary" onclick="copyLetter()">Copy Appeal Letter</button>
+<button onclick="downloadLetter()">Download Appeal Letter</button>
+<div class="notice">
+Review your letter carefully and correct any inaccurate details before submitting it. AccountRestore cannot submit appeals or guarantee that Meta will restore your account.
+</div>
+</div>
+</div>
+
+<p style="text-align:center;margin-top:20px"><a href="./index.html">← Return to homepage</a></p>
+</main>
+
+<script>
+let appealText = "";
+
+function generate(){
+const platform=document.getElementById("platform").value;
+const problem=document.getElementById("problem").value;
+const username=document.getElementById("username").value.trim();
+const date=document.getElementById("date").value;
+const explanation=document.getElementById("explanation").value.trim();
+const action=document.getElementById("action").value;
+
+if(!explanation){
+alert("Please explain what happened.");
+return;
+}
+
+const problemNames={
+disabled:"disabled",
+suspended:"suspended",
+restricted:"restricted",
+review:"under review"
+};
+
+const requests={
+review:"I respectfully request a review of this decision.",
+explanation:"I would appreciate an explanation of the reason for this restriction.",
+access:"I would appreciate guidance on the available options for restoring access."
+};
+
+appealText=
+"Subject: Request for Review of "+platform+" Account\n\n"+
+"Dear "+platform+" Support Team,\n\n"+
+"I am writing to request assistance regarding my "+platform+" account"+
+(username?" identified as "+username:"")+
+", which is currently "+problemNames[problem]+".\n\n"+
+(date?"I first experienced this issue on "+date+".\n\n":"")+
+"Description of the situation:\n"+explanation+"\n\n"+
+requests[action]+"\n\n"+
+"I am willing to provide any appropriate information through your official verification process. I would appreciate your assistance in reviewing my situation and explaining the next steps available to me.\n\n"+
+"Thank you for your time and consideration.\n\n"+
+"Kind regards,\n"+
+(username||"Account holder");
+
+document.getElementById("letter").textContent=appealText;
+document.getElementById("result").style.display="block";
+document.getElementById("result").scrollIntoView({behavior:"smooth"});
+}
+
+function copyLetter(){
+if(!appealText)return;
+if(navigator.clipboard && window.isSecureContext){
+navigator.clipboard.writeText(appealText)
+.then(()=>alert("Appeal copied successfully."))
+.catch(()=>alert("Please select and copy the appeal manually."));
+}else{
+alert("Please select and copy the appeal manually.");
+}
+}
+
+function downloadLetter(){
+if(!appealText)return;
+const blob=new Blob([appealText],{type:"text/plain;charset=utf-8"});
+const url=URL.createObjectURL(blob);
+const a=document.createElement("a");
+a.href=url;
+a.download="AccountRestore-Appeal.txt";
+a.click();
+URL.revokeObjectURL(url);
+}
+</script>
+</body>
+</html>
