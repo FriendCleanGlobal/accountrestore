@@ -3,135 +3,488 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#102c55">
+
 <title>Account Diagnosis | AccountRestore</title>
+
 <style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#f3f7fd;color:#172b49}
-header{background:#102c55;color:white;padding:20px;text-align:center}
-main{max-width:650px;margin:35px auto;padding:20px}
-.card{background:white;padding:25px;border-radius:14px;box-shadow:0 4px 18px #102c5512}
-h1,h2{color:#102c55}
-p{line-height:1.6;color:#596b82}
-label{display:block;margin:18px 0 7px;font-weight:bold}
-select{width:100%;padding:14px;border:1px solid #ccd6e5;border-radius:8px;font-size:16px;background:white}
-button{width:100%;padding:14px;margin-top:20px;background:#1769e0;color:white;border:0;border-radius:8px;font-size:16px;font-weight:bold}
-.result{margin-top:25px;padding:18px;background:#eaf2ff;border-radius:10px;display:none}
-a{color:#1769e0;font-weight:bold}
-.small{font-size:13px;color:#64748b}
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f3f7fc;
+  color: #203047;
+  line-height: 1.6;
+}
+
+header {
+  background: #102c55;
+  color: white;
+  padding: 18px 6%;
+}
+
+header a {
+  color: white;
+  text-decoration: none;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #65b6ff;
+}
+
+main {
+  max-width: 760px;
+  margin: 35px auto;
+  padding: 0 18px;
+}
+
+.panel {
+  background: white;
+  border: 1px solid #e1e9f3;
+  border-radius: 14px;
+  padding: 25px;
+  box-shadow: 0 5px 20px rgba(20,45,80,.05);
+}
+
+h1, h2, h3 {
+  color: #102c55;
+}
+
+h1 {
+  font-size: 29px;
+}
+
+.intro {
+  color: #61738b;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin: 20px 0 8px;
+}
+
+select {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #cbd6e4;
+  border-radius: 8px;
+  background: white;
+  font-size: 16px;
+  color: #203047;
+}
+
+button {
+  width: 100%;
+  margin-top: 24px;
+  padding: 15px;
+  background: #1264ad;
+  color: white;
+  border: 0;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0d4f8d;
+}
+
+.result {
+  display: none;
+  margin-top: 25px;
+  padding: 22px;
+  background: #eef5fd;
+  border-radius: 10px;
+  border-left: 4px solid #2677c9;
+}
+
+.result h2 {
+  margin-top: 0;
+}
+
+.result li {
+  margin-bottom: 10px;
+}
+
+.official-link {
+  display: inline-block;
+  margin-top: 10px;
+  margin-right: 8px;
+  margin-bottom: 8px;
+  padding: 11px 15px;
+  background: #1264ad;
+  color: white;
+  border-radius: 7px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.secondary-link {
+  background: #102c55;
+}
+
+.warning {
+  background: #fff7e6;
+  border-left: 4px solid #e3a329;
+  padding: 15px;
+  margin-top: 20px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px 15px;
+  color: #65758a;
+  font-size: 13px;
+}
+
+footer a {
+  color: #1264ad;
+  text-decoration: none;
+  margin: 0 7px;
+}
+
+@media(max-width:500px) {
+  .panel {
+    padding: 19px;
+  }
+
+  h1 {
+    font-size: 25px;
+  }
+}
 </style>
 </head>
+
 <body>
+
 <header>
-<h2 style="color:white;margin:0">AccountRestore</h2>
-<p style="color:#dceaff;margin:5px">Account Problem Diagnosis</p>
+  <a href="index.html" class="logo">
+    Account<span>Restore</span>
+  </a>
 </header>
 
 <main>
-<div class="card">
-<h1>Let's understand your account problem</h1>
-<p>Answer these questions to receive guidance for your Facebook or Instagram account.</p>
 
-<label for="platform">1. Which platform are you having problems with?</label>
-<select id="platform">
-<option value="">Select platform</option>
-<option value="Facebook">Facebook</option>
-<option value="Instagram">Instagram</option>
-</select>
+  <div class="panel">
 
-<label for="problem">2. What is happening to your account?</label>
-<select id="problem">
-<option value="">Select your problem</option>
-<option value="disabled">My account has been disabled</option>
-<option value="suspended">My account has been suspended</option>
-<option value="hacked">My account has been hacked</option>
-<option value="restricted">My account has restrictions</option>
-<option value="login">I cannot log in</option>
-<option value="verification">I have an identity verification problem</option>
-</select>
+    <h1>Account Diagnosis</h1>
 
-<label for="message">3. What message does the platform display? (Optional)</label>
-<select id="message">
-<option value="">Select if applicable</option>
-<option value="review">Request a review</option>
-<option value="permanently">Permanently disabled</option>
-<option value="suspicious">Suspicious activity detected</option>
-<option value="identity">Confirm your identity</option>
-<option value="unknown">I don't understand the message</option>
-</select>
+    <p class="intro">
+      Tell us what is happening with your social media account.
+      We will provide guidance and direct you to the appropriate
+      official recovery resources.
+    </p>
 
-<button onclick="diagnose()">Diagnose My Problem</button>
+    <form id="diagnosisForm">
 
-<div id="result" class="result" aria-live="polite"></div>
-</div>
+      <label for="platform">1. Which platform are you using?</label>
 
-<p class="small" style="margin-top:20px">
-Privacy: Your answers are processed on your device and are not submitted to a server. Never enter passwords, login codes or identity documents here.
-</p>
-<p style="text-align:center"><a href="./index.html">← Back to AccountRestore homepage</a></p>
+      <select id="platform" required>
+        <option value="">Select platform</option>
+        <option value="Facebook">Facebook</option>
+        <option value="Instagram">Instagram</option>
+      </select>
+
+      <label for="problem">2. What is your account problem?</label>
+
+      <select id="problem" required>
+        <option value="">Select your problem</option>
+        <option value="hacked">My account was hacked</option>
+        <option value="disabled">My account was disabled or suspended</option>
+        <option value="password">I forgot my password</option>
+        <option value="email">I lost access to my email or phone</option>
+        <option value="security">I noticed suspicious login activity</option>
+        <option value="other">Another account access problem</option>
+      </select>
+
+      <label for="access">3. Can you currently access your account?</label>
+
+      <select id="access" required>
+        <option value="">Select an answer</option>
+        <option value="yes">Yes, I can still access it</option>
+        <option value="no">No, I cannot access it</option>
+        <option value="sometimes">Sometimes</option>
+        <option value="unsure">I am not sure</option>
+      </select>
+
+      <button type="submit">Diagnose My Account</button>
+
+    </form>
+
+    <div class="result" id="result" aria-live="polite">
+
+      <h2 id="resultTitle">Your Recovery Guidance</h2>
+
+      <p id="resultDescription"></p>
+
+      <h3>Recommended steps</h3>
+
+      <ol id="steps"></ol>
+
+      <h3>Official recovery resources</h3>
+
+      <div id="links"></div>
+
+      <div class="warning">
+        <strong>Protect your account:</strong>
+        Never share your password, login code, two-factor authentication
+        code or recovery code with AccountRestore or anyone claiming
+        they can guarantee account recovery.
+      </div>
+
+      <p>
+        <strong>Important:</strong>
+        These recommendations are guidance based on your answers.
+        AccountRestore cannot inspect your actual account or determine
+        Meta's decision.
+      </p>
+
+      <button type="button" onclick="window.location.href='appeal.html'">
+        Prepare an Appeal
+      </button>
+
+      <button type="button"
+        onclick="window.location.href='contact.html'"
+        style="background:#102c55">
+        Contact AccountRestore
+      </button>
+
+    </div>
+
+  </div>
+
 </main>
 
+<footer>
+  <p>AccountRestore provides independent recovery guidance.</p>
+  <p>
+    <a href="index.html">Home</a>
+    <a href="appeal.html">Appeal Assistant</a>
+    <a href="contact.html">Contact</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="terms.html">Terms</a>
+  </p>
+  <p>Not affiliated with Meta, Facebook or Instagram.</p>
+</footer>
+
 <script>
-function diagnose(){
-const platform=document.getElementById("platform").value;
-const problem=document.getElementById("problem").value;
-const message=document.getElementById("message").value;
-const result=document.getElementById("result");
+const form = document.getElementById("diagnosisForm");
 
-if(!platform||!problem){
-alert("Please select your platform and account problem.");
-return;
-}
+form.addEventListener("submit", function(event) {
+  event.preventDefault();
 
-let title="";
-let advice="";
-let link="";
+  const platform = document.getElementById("platform").value;
+  const problem = document.getElementById("problem").value;
+  const access = document.getElementById("access").value;
 
-if(problem==="disabled"||problem==="suspended"){
-title="Disabled or suspended account";
-advice="Review the notice displayed when you attempt to log in. Follow the official review or appeal instructions provided by the platform. If a review is available, submit accurate information and wait for the response.";
-link=platform==="Facebook"?"https://www.facebook.com/help/":"https://help.instagram.com/";
-}
-else if(problem==="hacked"){
-title="Possible account compromise";
-advice="Use the official compromised-account recovery service. Secure your email account, change reused passwords and review any unfamiliar devices or sessions.";
-link=platform==="Facebook"?"https://www.facebook.com/hacked":"https://www.instagram.com/hacked/";
-}
-else if(problem==="restricted"){
-title="Account restrictions";
-advice="Check your account status and any notices about policy violations. Review the affected content and use the official review option if one is available.";
-link=platform==="Facebook"?"https://www.facebook.com/account_status":"https://www.instagram.com/account_status/";
-}
-else if(problem==="login"){
-title="Login difficulties";
-advice="Check your username, email or phone number. Try the official account recovery process and make sure you still have access to your registered email or phone.";
-link=platform==="Facebook"?"https://www.facebook.com/login/identify":"https://www.instagram.com/accounts/password/reset/";
-}
-else{
-title="Identity verification";
-advice="Follow the identity verification instructions displayed by the platform. Only submit documents through an official Meta website or app.";
-link=platform==="Facebook"?"https://www.facebook.com/help/":"https://help.instagram.com/";
-}
+  if (!platform || !problem || !access) {
+    alert("Please answer all three questions.");
+    return;
+  }
 
-let extra="";
-if(message==="permanently"){
-extra=" The notice may indicate a permanent decision. Check whether the platform offers any further review option.";
-}
-if(message==="review"){
-extra=" Follow the review instructions and keep a record of your submission.";
-}
-if(message==="suspicious"){
-extra=" Prioritise securing your email and checking for unauthorised access.";
-}
-if(message==="identity"){
-extra=" Follow the official identity confirmation instructions.";
-}
+  const isFacebook = platform === "Facebook";
 
-result.style.display="block";
-result.innerHTML="<h2>"+title+"</h2><p>"+advice+extra+"</p><p><strong>Recommended next step:</strong></p><p><a href='"+link+"' target='_blank' rel='noopener'>Open official "+platform+" support →</a></p><p class='small'>This is guidance, not a direct account-status check or a guarantee of restoration.</p>";
-result.scrollIntoView({behavior:"smooth"});
-}
+  const resources = {
+    facebook: [
+      {
+        label: "Facebook Hacked Account Recovery",
+        url: "https://www.facebook.com/hacked"
+      },
+      {
+        label: "Facebook Help Centre",
+        url: "https://www.facebook.com/help"
+      }
+    ],
+    instagram: [
+      {
+        label: "Instagram Hacked Account Recovery",
+        url: "https://www.instagram.com/hacked/"
+      },
+      {
+        label: "Instagram Help Centre",
+        url: "https://help.instagram.com/"
+      }
+    ]
+  };
+
+  const selectedResources = isFacebook
+    ? resources.facebook
+    : resources.instagram;
+
+  let title = "";
+  let description = "";
+  let instructions = [];
+
+  if (problem === "hacked") {
+    title = "Possible Account Hacking";
+
+    description =
+      "Your answers indicate that your account may have been compromised. " +
+      "Prioritise securing your account and email address.";
+
+    instructions = [
+      "Use a trusted device and visit the official recovery page.",
+      "Follow the platform's instructions to identify and recover your account.",
+      "Change your password if you regain access.",
+      "Review unfamiliar devices and remove unauthorised sessions.",
+      "Enable two-factor authentication and secure your email account."
+    ];
+  }
+
+  else if (problem === "disabled") {
+    title = "Disabled or Suspended Account";
+
+    description =
+      "Your account may have been restricted by the platform. " +
+      "Check the notice displayed when you attempt to log in.";
+
+    instructions = [
+      "Read the notification explaining the restriction.",
+      "Check whether the platform provides an appeal or review option.",
+      "Read the relevant platform rules and understand the stated reason.",
+      "If an appeal is available, provide truthful and relevant information.",
+      "Monitor official notifications for the platform's response."
+    ];
+  }
+
+  else if (problem === "password") {
+    title = "Forgotten Password";
+
+    description =
+      "You may be able to regain access using the official password recovery process.";
+
+    instructions = [
+      "Open the official login page.",
+      "Choose the Forgotten Password or password reset option.",
+      "Enter your account username, email or phone number as requested.",
+      "Follow the verification instructions sent by the platform.",
+      "Create a strong, unique password after regaining access."
+    ];
+  }
+
+  else if (problem === "email") {
+    title = "Lost Access to Email or Phone";
+
+    description =
+      "Losing access to your recovery email or phone can make account recovery difficult.";
+
+    instructions = [
+      "First try to recover your email account or phone number through its provider.",
+      "Visit the official platform recovery page.",
+      "Choose another available verification method if offered.",
+      "Follow any identity verification instructions shown by the platform.",
+      "Update your recovery details if you successfully regain access."
+    ];
+  }
+
+  else if (problem === "security") {
+    title = "Suspicious Account Activity";
+
+    description =
+      "Your account may have unusual activity that needs attention.";
+
+    instructions = [
+      "Change your password if you can safely access the account.",
+      "Review active login sessions and remove unfamiliar devices.",
+      "Check your email and phone number associated with the account.",
+      "Enable two-factor authentication.",
+      "Report unauthorised activity through the platform's official help resources."
+    ];
+  }
+
+  else {
+    title = "General Account Access Problem";
+
+    description =
+      "Your issue needs further identification. Start with the official help resources.";
+
+    instructions = [
+      "Check the message displayed when you try to log in.",
+      "Confirm that you are using the correct username or account details.",
+      "Use the platform's official Help Centre.",
+      "Follow the instructions relevant to the message you receive.",
+      "Keep a record of any official reference numbers or responses."
+    ];
+  }
+
+  if (access === "yes" && problem !== "password") {
+    instructions.push(
+      "Since you can still access your account, secure it before logging out or changing devices."
+    );
+  }
+
+  if (access === "sometimes") {
+    instructions.push(
+      "While you have access, check your recovery details and secure your account."
+    );
+  }
+
+  if (access === "no") {
+    instructions.push(
+      "Use the official recovery process from a device and network you normally use, if possible."
+    );
+  }
+
+  document.getElementById("resultTitle").textContent = title;
+
+  document.getElementById("resultDescription").textContent =
+    description;
+
+  const stepsElement = document.getElementById("steps");
+  stepsElement.innerHTML = "";
+
+  instructions.forEach(function(instruction) {
+    const li = document.createElement("li");
+    li.textContent = instruction;
+    stepsElement.appendChild(li);
+  });
+
+  const linksElement = document.getElementById("links");
+  linksElement.innerHTML = "";
+
+  selectedResources.forEach(function(resource) {
+    const link = document.createElement("a");
+
+    link.href = resource.url;
+    link.textContent = resource.label;
+    link.className = "official-link";
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+
+    linksElement.appendChild(link);
+  });
+
+  const generalHelp = document.createElement("a");
+  generalHelp.href = "https://www.facebook.com/help/";
+  generalHelp.textContent = "Meta Help Centre";
+  generalHelp.className = "official-link secondary-link";
+  generalHelp.target = "_blank";
+  generalHelp.rel = "noopener noreferrer";
+
+  linksElement.appendChild(generalHelp);
+
+  document.getElementById("result").style.display = "block";
+
+  document.getElementById("result").scrollIntoView({
+    behavior: "smooth",
+    block: "start"
+  });
+});
 </script>
+
 </body>
 </html>
