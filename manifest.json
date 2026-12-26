@@ -1,8 +1,11 @@
+
 {
   "id": "./",
   "name": "AccountRestore",
   "short_name": "AccountRestore",
   "description": "Independent Facebook and Instagram account recovery guidance and assistance.",
+  "lang": "en",
+  "dir": "ltr",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -17,12 +20,6 @@
   "icons": [
     {
       "src": "icon.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
