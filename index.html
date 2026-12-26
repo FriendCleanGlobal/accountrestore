@@ -6,11 +6,24 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#102c55">
 
-<title>AccountRestore | Social Media Account Recovery Guidance</title>
+<title>Facebook & Instagram Account Recovery Guidance | AccountRestore</title>
 
-<meta name="description" content="Get clear guidance for Facebook and Instagram account access problems, hacked accounts, disabled accounts and appeal preparation.">
+<meta name="description" content="Get independent guidance for hacked, disabled or inaccessible Facebook and Instagram accounts. Understand recovery options, diagnose account problems and prepare clear appeals.">
 
-<meta name="google-site-verification" content="LS1TMHUF6EFgiJjPGayJmSfyHggHXzJDpncCeDMvt_o" />
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://friendcleanglobal.github.io/accountrestore/">
+
+<meta name="google-site-verification" content="LS1TMHUF6EFgiJjPGayJmSfyHggHXzJDpncCeDMvt_o">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="AccountRestore | Facebook and Instagram Account Recovery Guidance">
+<meta property="og:description" content="Independent guidance for hacked, disabled and inaccessible social media accounts. Get practical recovery guidance and prepare clear appeals.">
+<meta property="og:url" content="https://friendcleanglobal.github.io/accountrestore/">
+<meta property="og:site_name" content="AccountRestore">
+
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AccountRestore | Account Recovery Guidance">
+<meta name="twitter:description" content="Practical guidance for Facebook and Instagram account access problems and appeal preparation.">
 
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
@@ -22,11 +35,20 @@
   padding: 0;
 }
 
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 20px;
+}
+
 body {
   font-family: Arial, Helvetica, sans-serif;
   background: #f4f7fc;
   color: #18283e;
-  line-height: 1.6;
+  line-height: 1.7;
+}
+
+a {
+  transition: 0.2s ease;
 }
 
 header {
@@ -73,7 +95,7 @@ nav a:hover {
 }
 
 .hero-content {
-  max-width: 800px;
+  max-width: 850px;
   margin: auto;
 }
 
@@ -86,7 +108,7 @@ nav a:hover {
 .hero p {
   font-size: 17px;
   color: #e2efff;
-  max-width: 680px;
+  max-width: 720px;
   margin: 0 auto 28px;
 }
 
@@ -136,20 +158,22 @@ nav a:hover {
   text-align: center;
   margin-bottom: 12px;
   font-size: 29px;
+  line-height: 1.3;
   color: #102c55;
 }
 
 .section-intro {
   text-align: center;
   color: #63738a;
-  max-width: 650px;
+  max-width: 720px;
   margin: 0 auto 32px;
 }
 
 .platform-grid,
 .service-grid,
 .tool-grid,
-.steps-grid {
+.steps-grid,
+.faq-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 20px;
@@ -176,6 +200,7 @@ nav a:hover {
 .card h3 {
   color: #102c55;
   margin-bottom: 9px;
+  line-height: 1.4;
 }
 
 .card p {
@@ -189,6 +214,10 @@ nav a:hover {
   color: #1264ad;
   font-weight: bold;
   text-decoration: none;
+}
+
+.card a:hover {
+  text-decoration: underline;
 }
 
 .service-card {
@@ -222,7 +251,6 @@ nav a:hover {
   margin-bottom: 12px;
 }
 
-/* Paid assistance section */
 .pricing-section {
   background: #eaf2fc;
 }
@@ -259,6 +287,12 @@ nav a:hover {
   border-radius: 8px;
   text-align: center;
   margin-top: auto;
+  text-decoration: none;
+}
+
+.pricing-card .payment-btn:hover {
+  background: #0c4f8c;
+  text-decoration: none;
 }
 
 .pricing-note {
@@ -291,9 +325,36 @@ nav a:hover {
 }
 
 .request-section p {
-  max-width: 650px;
+  max-width: 720px;
   margin: 0 auto 22px;
   color: #63738a;
+}
+
+.faq-section {
+  background: #f4f7fc;
+}
+
+.faq-card {
+  background: white;
+  border: 1px solid #e2e9f2;
+  border-radius: 12px;
+  padding: 22px;
+}
+
+.faq-card h3 {
+  color: #102c55;
+  font-size: 17px;
+  margin-bottom: 9px;
+}
+
+.faq-card p {
+  color: #63738a;
+  font-size: 14px;
+}
+
+.faq-card a {
+  color: #1264ad;
+  font-weight: bold;
 }
 
 footer {
@@ -335,6 +396,7 @@ footer p {
   background: #65b6ff;
   color: #102c55;
   font-weight: bold;
+  cursor: pointer;
 }
 
 @media (max-width: 600px) {
@@ -347,12 +409,24 @@ footer p {
     margin: 0 6px;
   }
 
+  nav > div:last-child {
+    line-height: 2.3;
+  }
+
   .hero {
     padding: 58px 6%;
   }
 
   .container {
     padding: 42px 6%;
+  }
+
+  .section-title {
+    font-size: 25px;
+  }
+
+  .card {
+    padding: 22px;
   }
 }
 </style>
@@ -361,7 +435,7 @@ footer p {
 <body>
 
 <header>
-  <nav>
+  <nav aria-label="Main navigation">
     <div class="logo">Account<span>Restore</span></div>
 
     <div>
@@ -375,14 +449,19 @@ footer p {
   </nav>
 </header>
 
+<main>
+
 <section class="hero" id="home">
   <div class="hero-content">
-    <h1>Get the Right Guidance for Your Social Media Account</h1>
+
+    <h1>Facebook &amp; Instagram Account Recovery Guidance</h1>
 
     <p>
-      Facing a hacked, disabled or inaccessible Facebook or Instagram account?
-      AccountRestore provides practical recovery guidance and helps you prepare
-      clear appeal messages.
+      Have you lost access to your Facebook or Instagram account?
+      Are you dealing with a hacked profile, a disabled account or a difficult
+      login problem? AccountRestore provides independent, practical guidance
+      to help you understand your situation, explore official recovery options
+      and prepare clear appeal messages.
     </p>
 
     <div class="buttons">
@@ -399,17 +478,19 @@ footer p {
       </a>
     </div>
 
-    <button class="install-btn" id="installBtn">
+    <button class="install-btn" id="installBtn" type="button">
       Install AccountRestore
     </button>
+
   </div>
 </section>
 
 <section class="container" id="platforms">
-  <h2 class="section-title">Supported Platforms</h2>
+  <h2 class="section-title">Facebook and Instagram Account Help</h2>
 
   <p class="section-intro">
-    Choose the platform where you are experiencing an account problem.
+    Select the social media platform where you are experiencing an account
+    access problem. Explore relevant guidance and practical next steps.
   </p>
 
   <div class="platform-grid">
@@ -422,10 +503,12 @@ footer p {
           d="M59 100V57h14l2-17H59V29c0-5 2-8 8-8h9V6c-4-1-9-1-14-1C48 5 40 13 40 29v11H26v17h14v43z"/>
       </svg>
 
-      <h3>Facebook</h3>
+      <h3>Facebook Account Recovery</h3>
 
       <p>
-        Guidance for hacked, disabled, suspended and inaccessible Facebook accounts.
+        Independent guidance for hacked, disabled, suspended and inaccessible
+        Facebook accounts, including help understanding available recovery
+        and appeal options.
       </p>
 
       <a href="diagnosis.html">Get Facebook Guidance →</a>
@@ -456,10 +539,11 @@ footer p {
         <circle cx="68" cy="32" r="4" fill="white"/>
       </svg>
 
-      <h3>Instagram</h3>
+      <h3>Instagram Account Recovery</h3>
 
       <p>
-        Guidance for disabled accounts, login problems, hacked profiles and appeals.
+        Guidance for disabled Instagram accounts, hacked profiles, login
+        difficulties and understanding available appeal options.
       </p>
 
       <a href="diagnosis.html">Get Instagram Guidance →</a>
@@ -469,39 +553,44 @@ footer p {
 </section>
 
 <section class="container">
-  <h2 class="section-title">How We Can Help</h2>
+  <h2 class="section-title">Common Social Media Account Problems</h2>
 
   <p class="section-intro">
-    Understand your problem and take informed steps towards resolving it.
+    Losing access to an account can be stressful. Understanding the type
+    of problem you are facing is an important first step.
   </p>
 
   <div class="service-grid">
 
     <div class="card service-card">
-      <h3>Hacked Accounts</h3>
+      <h3>Hacked Facebook or Instagram Accounts</h3>
       <p>
-        Learn the recommended steps to secure your account and use official recovery channels.
+        Learn recommended steps for securing your account, checking your
+        recovery options and using official account recovery channels.
       </p>
     </div>
 
     <div class="card service-card">
-      <h3>Disabled Accounts</h3>
+      <h3>Disabled or Suspended Accounts</h3>
       <p>
-        Understand possible reasons for account restrictions and available appeal options.
+        Understand possible reasons for account restrictions and learn
+        about available review and appeal processes.
       </p>
     </div>
 
     <div class="card service-card">
-      <h3>Login Problems</h3>
+      <h3>Login and Access Problems</h3>
       <p>
-        Get guidance for common login, access and verification difficulties.
+        Get guidance for common login difficulties, verification problems
+        and situations where you cannot access your account.
       </p>
     </div>
 
     <div class="card service-card">
-      <h3>Appeal Preparation</h3>
+      <h3>Account Appeal Preparation</h3>
       <p>
-        Prepare a clear and respectful appeal message for your situation.
+        Organise your explanation and prepare a clear, respectful and
+        truthful appeal message based on your circumstances.
       </p>
     </div>
 
@@ -509,42 +598,48 @@ footer p {
 </section>
 
 <section class="container" id="tools">
-  <h2 class="section-title">Our Free Tools</h2>
+  <h2 class="section-title">Free Account Recovery Tools</h2>
 
   <p class="section-intro">
-    Start with our practical tools to understand your account problem.
+    Start with our free tools to understand your social media account
+    problem and prepare for the next appropriate step.
   </p>
 
   <div class="tool-grid">
 
     <div class="card tool-card">
-      <h3>Account Diagnosis</h3>
+      <h3>Account Diagnosis Tool</h3>
+
       <p>
-        Identify your account issue and receive relevant guidance and next steps.
+        Identify your account access issue and receive relevant guidance
+        about possible recovery options and next steps.
       </p>
+
       <a class="btn" href="diagnosis.html">Start Diagnosis</a>
     </div>
 
     <div class="card tool-card">
-      <h3>Appeal Assistant</h3>
+      <h3>Appeal Preparation Assistant</h3>
+
       <p>
-        Generate a personalized appeal draft that you can copy or download.
+        Prepare a personalised appeal draft that you can review, copy
+        and use when submitting an appeal through the appropriate official channel.
       </p>
+
       <a class="btn" href="appeal.html">Prepare Appeal</a>
     </div>
 
   </div>
 </section>
 
-<!-- PAID ASSISTANCE SERVICES -->
 <section class="pricing-section" id="pricing">
   <div class="container">
 
-    <h2 class="section-title">Our Paid Assistance Services</h2>
+    <h2 class="section-title">Personal Account Recovery Assistance</h2>
 
     <p class="section-intro">
-      Need additional support? Choose the assistance service that best
-      matches your situation.
+      Need additional guidance? Choose the service that best matches
+      your situation. Review the service details before making payment.
     </p>
 
     <div class="service-grid">
@@ -615,10 +710,12 @@ footer p {
 
 <section class="steps">
   <div class="container">
-    <h2 class="section-title">How It Works</h2>
+
+    <h2 class="section-title">How AccountRestore Works</h2>
 
     <p class="section-intro">
-      A simple process to help you understand your next steps.
+      Follow a simple process to understand your account problem
+      and make informed decisions about your next steps.
     </p>
 
     <div class="steps-grid">
@@ -626,25 +723,109 @@ footer p {
       <div class="card">
         <div class="step-number">1</div>
         <h3>Choose Your Platform</h3>
-        <p>Select Facebook or Instagram.</p>
+        <p>
+          Select Facebook or Instagram, depending on where you are
+          experiencing an account access problem.
+        </p>
       </div>
 
       <div class="card">
         <div class="step-number">2</div>
         <h3>Identify Your Problem</h3>
-        <p>Use the diagnosis tool to understand your issue.</p>
+        <p>
+          Use the account diagnosis tool to understand your issue
+          and explore relevant guidance.
+        </p>
       </div>
 
       <div class="card">
         <div class="step-number">3</div>
         <h3>Prepare Your Appeal</h3>
-        <p>Create a clear appeal draft if an appeal is appropriate.</p>
+        <p>
+          Create a clear and respectful appeal draft if an appeal
+          is appropriate for your situation.
+        </p>
       </div>
 
       <div class="card">
         <div class="step-number">4</div>
         <h3>Follow Official Steps</h3>
-        <p>Use the relevant official platform channels to submit requests.</p>
+        <p>
+          Use the relevant official platform channels to submit
+          recovery requests or appeals.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="faq-section">
+  <div class="container">
+
+    <h2 class="section-title">Frequently Asked Questions</h2>
+
+    <p class="section-intro">
+      Here are answers to common questions about our independent
+      Facebook and Instagram account recovery guidance services.
+    </p>
+
+    <div class="faq-grid">
+
+      <div class="faq-card">
+        <h3>Can AccountRestore recover my Facebook account directly?</h3>
+        <p>
+          No. AccountRestore provides independent guidance and appeal
+          preparation. Only the relevant platform can make decisions
+          about restoring or restricting an account.
+        </p>
+      </div>
+
+      <div class="faq-card">
+        <h3>Can you help with a disabled Instagram account?</h3>
+        <p>
+          We can help you understand your described situation, explore
+          available official appeal options and prepare a clear appeal
+          message where appropriate.
+        </p>
+      </div>
+
+      <div class="faq-card">
+        <h3>Do you guarantee successful account recovery?</h3>
+        <p>
+          No. Account recovery decisions are made by the relevant
+          platform. We do not guarantee that an account will be restored.
+        </p>
+      </div>
+
+      <div class="faq-card">
+        <h3>Do I need to share my password or login code?</h3>
+        <p>
+          No. Never share your password, one-time login codes,
+          authentication codes or recovery codes with AccountRestore
+          or anyone claiming to recover your account.
+        </p>
+      </div>
+
+      <div class="faq-card">
+        <h3>What is the difference between the free tools and paid services?</h3>
+        <p>
+          The free tools help you understand your issue and prepare
+          an appeal draft. Paid services offer additional personal
+          guidance or appeal preparation assistance.
+        </p>
+      </div>
+
+      <div class="faq-card">
+        <h3>How do I request personal assistance?</h3>
+        <p>
+          Submit your details through our
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLSewGuz1ndA5TZcJlKBP4ErvNTA9bqTshpd1W0psEBGyDodAzw/viewform">
+            assistance request form
+          </a>.
+          Provide a description of your problem without including
+          passwords or security codes.
+        </p>
       </div>
 
     </div>
@@ -655,8 +836,10 @@ footer p {
   <h2 class="section-title">Need Personal Assistance?</h2>
 
   <p>
-    Submit your account access problem through our customer request form.
-    We will review the information and provide appropriate guidance.
+    If you need additional guidance with a hacked, disabled or
+    inaccessible social media account, submit your problem through
+    our customer request form. We will review the information and
+    provide appropriate guidance.
   </p>
 
   <a class="btn btn-request"
@@ -666,25 +849,33 @@ footer p {
 </section>
 
 <section class="container about" id="about">
+
   <h2 class="section-title">About AccountRestore</h2>
 
   <p class="section-intro">
-    AccountRestore is an independent guidance platform created to help people
-    understand social media account access problems and prepare for appropriate
-    recovery and appeal processes.
+    AccountRestore is an independent guidance platform created to help
+    people understand social media account access problems and prepare
+    for appropriate recovery and appeal processes.
+    Our goal is to make complicated account access situations easier
+    to understand through practical information, clear guidance and
+    structured appeal preparation.
   </p>
 
   <div class="notice">
     <strong>Important Notice:</strong>
-    AccountRestore is not affiliated with, endorsed by or operated by Meta,
-    Facebook or Instagram. We cannot access Meta's internal systems, directly
-    restore accounts or guarantee successful recovery. Appeal drafts are not
-    automatically submitted to any platform.
-    Never share your password, login codes or recovery codes with anyone.
+    AccountRestore is not affiliated with, endorsed by or operated by
+    Meta, Facebook or Instagram. We cannot access Meta's internal systems,
+    directly restore accounts or guarantee successful recovery.
+    Appeal drafts are not automatically submitted to any platform.
+    Never share your password, login codes or recovery codes.
   </div>
+
 </section>
 
+</main>
+
 <footer>
+
   <div class="logo">Account<span>Restore</span></div>
 
   <p>Practical guidance. Clear steps. Safer account recovery.</p>
@@ -694,7 +885,7 @@ footer p {
     <a href="appeal.html">Appeal Assistant</a>
     <a href="#pricing">Paid Services</a>
     <a href="https://docs.google.com/forms/d/e/1FAIpQLSewGuz1ndA5TZcJlKBP4ErvNTA9bqTshpd1W0psEBGyDodAzw/viewform">Request Assistance</a>
-    <a href="contact.html">Contact & Support</a>
+    <a href="contact.html">Contact &amp; Support</a>
     <a href="privacy.html">Privacy Policy</a>
     <a href="terms.html">Terms of Service</a>
   </div>
@@ -702,6 +893,7 @@ footer p {
   <p>Contact: jacobpaul6922@gmail.com</p>
 
   <p>© 2026 AccountRestore. All rights reserved.</p>
+
 </footer>
 
 <script>
@@ -712,7 +904,10 @@ window.addEventListener("beforeinstallprompt", function(event) {
   deferredInstallPrompt = event;
 
   const installButton = document.getElementById("installBtn");
-  installButton.style.display = "inline-block";
+
+  if (installButton) {
+    installButton.style.display = "inline-block";
+  }
 });
 
 document.getElementById("installBtn").addEventListener("click", async function() {
@@ -720,8 +915,8 @@ document.getElementById("installBtn").addEventListener("click", async function()
 
   deferredInstallPrompt.prompt();
   await deferredInstallPrompt.userChoice;
-  deferredInstallPrompt = null;
 
+  deferredInstallPrompt = null;
   this.style.display = "none";
 });
 
