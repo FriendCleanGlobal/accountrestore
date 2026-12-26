@@ -1,21 +1,21 @@
 
 {
+  "id": "./",
   "name": "AccountRestore",
   "short_name": "AccountRestore",
-  "description": "Facebook and Instagram account recovery guidance and assistance.",
+  "description": "Independent Facebook and Instagram account recovery guidance and assistance.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#f3f7fd",
   "theme_color": "#102c55",
+  "categories": [
+    "utilities",
+    "productivity"
+  ],
+  "prefer_related_applications": false,
   "icons": [
-    {
-      "src": "icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any"
-    },
     {
       "src": "icon.png",
       "sizes": "192x192",
@@ -26,6 +26,12 @@
       "src": "icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
       "purpose": "any"
     }
   ]
